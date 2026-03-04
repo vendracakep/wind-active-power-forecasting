@@ -1,0 +1,39 @@
+{
+    "feature_cols": [
+        "Wspd",
+        "Wdir",
+        "Etmp",
+        "Itmp",
+        "Ndir",
+        "Pab1",
+        "Pab2",
+        "Pab3",
+        "Prtv",
+        "T2m",
+        "Sp",
+        "RelH",
+        "Wspd_w",
+        "Wdir_w",
+        "Tp",
+        "x",
+        "y",
+        "Ele",
+        "hour_sin",
+        "hour_cos",
+        "Patv_lag1",
+        "Patv_lag2",
+        "Patv_lag3",
+        "Wspd_lag1",
+        "Wspd_lag2",
+        "Wspd_lag3"
+    ],
+    "target_col": "Patv",
+    "window_size": 24,
+    "lags": [
+        1,
+        2,
+        3
+    ],
+    "n_features": 26,
+    "forecast_steps": 36
+}
